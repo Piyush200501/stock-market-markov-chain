@@ -209,24 +209,24 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-01",
-  base_date_formatted: "Tuesday, 01 Dec 2026",
-  target_date: "2026-12-02",
-  target_date_formatted: "Wednesday, 02 Dec 2026",
-  today_date: "2026-12-01",
+  base_date: "2026-12-02",
+  base_date_formatted: "Wednesday, 02 Dec 2026",
+  target_date: "2026-12-03",
+  target_date_formatted: "Thursday, 03 Dec 2026",
+  today_date: "2026-12-02",
   today_state: 2,
   today_state_name: "Downward",
-  today_regime: "N",
-  today_return: -0.009888,
-  today_flow: 484.7, // Real NSE FII+DII flow 2026-12-02
-  tomorrow_probs: [0.3871, 0.3502, 0.2627],
+  today_regime: "SP",
+  today_return: -0.008659,
+  today_flow: 3556.43, // Real NSE FII+DII flow 2026-12-03
+  tomorrow_probs: [0.4833, 0.2167, 0.3],
   predicted_state: 1,
   predicted_state_name: "Upward",
-  top2_states: [1, 2],
-  top2_state_names: ["Upward", "Downward"],
-  confidence: 0.3871,
-  confidence_pct: "38.7%",
-  transition_formula: "P(X_{t+1} | X_t=Downward, R_t=N)",
+  top2_states: [1, 3],
+  top2_state_names: ["Upward", "Stagnant"],
+  confidence: 0.4833,
+  confidence_pct: "48.3%",
+  transition_formula: "P(X_{t+1} | X_t=Downward, R_t=SP)",
 };
 
 const DEFAULT_BASELINE_TPM: TPM = [
@@ -484,24 +484,6 @@ function generateFallbackFlowSeries(days = 60): FlowPoint[] {
 }
 
 const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
-  {
-    "base_date": "2026-09-24",
-    "target_date": "2026-09-25",
-    "date": "2026-09-25",
-    "base_state": 2,
-    "base_state_name": "Downward",
-    "base_return_pct": -1.65,
-    "regime": "SN",
-    "net_flow": -726.18,
-    "predicted_state": 2,
-    "predicted_state_name": "Downward",
-    "actual_state": 1,
-    "actual_state_name": "Upward",
-    "actual_return_pct": 0.335,
-    "probs": [0.3756, 0.4131, 0.2113],
-    "correct_top1": false,
-    "correct_top2": true
-  },
   {
     "base_date": "2026-09-25",
     "target_date": "2026-09-28",
@@ -1291,6 +1273,24 @@ const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
     "actual_state_name": "Downward",
     "actual_return_pct": -0.866,
     "probs": [0.3871, 0.3502, 0.2627],
+    "correct_top1": false,
+    "correct_top2": true
+  },
+  {
+    "base_date": "2026-12-02",
+    "target_date": "2026-12-03",
+    "date": "2026-12-03",
+    "base_state": 2,
+    "base_state_name": "Downward",
+    "base_return_pct": -0.866,
+    "regime": "SP",
+    "net_flow": 3556.43,
+    "predicted_state": 1,
+    "predicted_state_name": "Upward",
+    "actual_state": 3,
+    "actual_state_name": "Stagnant",
+    "actual_return_pct": -0.084,
+    "probs": [0.4833, 0.2167, 0.3],
     "correct_top1": false,
     "correct_top2": true
   }
