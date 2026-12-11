@@ -209,24 +209,24 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-09",
-  base_date_formatted: "Wednesday, 09 Dec 2026",
-  target_date: "2026-12-10",
-  target_date_formatted: "Thursday, 10 Dec 2026",
-  today_date: "2026-12-09",
-  today_state: 3,
-  today_state_name: "Stagnant",
+  base_date: "2026-12-07",
+  base_date_formatted: "Monday, 07 Dec 2026",
+  target_date: "2026-12-08",
+  target_date_formatted: "Tuesday, 08 Dec 2026",
+  today_date: "2026-12-07",
+  today_state: 1,
+  today_state_name: "Upward",
   today_regime: "SP",
-  today_return: 0.001079,
-  today_flow: 2757.79, // Real NSE FII+DII flow 2026-12-10
-  tomorrow_probs: [0.3809, 0.2667, 0.3524],
+  today_return: 0.008613,
+  today_flow: 4028.24, // Real NSE FII+DII flow 2026-12-11
+  tomorrow_probs: [0.4202, 0.2059, 0.3739],
   predicted_state: 1,
   predicted_state_name: "Upward",
   top2_states: [1, 3],
   top2_state_names: ["Upward", "Stagnant"],
-  confidence: 0.3809,
-  confidence_pct: "38.1%",
-  transition_formula: "P(X_{t+1} | X_t=Stagnant, R_t=SP)",
+  confidence: 0.4202,
+  confidence_pct: "42.0%",
+  transition_formula: "P(X_{t+1} | X_t=Upward, R_t=SP)",
 };
 
 const DEFAULT_BASELINE_TPM: TPM = [
@@ -484,6 +484,24 @@ function generateFallbackFlowSeries(days = 60): FlowPoint[] {
 }
 
 const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
+  {
+    "base_date": "2026-09-30",
+    "target_date": "2026-10-01",
+    "date": "2026-10-01",
+    "base_state": 2,
+    "base_state_name": "Downward",
+    "base_return_pct": -0.422,
+    "regime": "N",
+    "net_flow": 1123.32,
+    "predicted_state": 1,
+    "predicted_state_name": "Upward",
+    "actual_state": 2,
+    "actual_state_name": "Downward",
+    "actual_return_pct": -0.881,
+    "probs": [0.3871, 0.3502, 0.2627],
+    "correct_top1": false,
+    "correct_top2": true
+  },
   {
     "base_date": "2026-10-01",
     "target_date": "2026-10-05",
@@ -1273,24 +1291,6 @@ const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
     "actual_state_name": "Stagnant",
     "actual_return_pct": 0.055,
     "probs": [0.4202, 0.2059, 0.3739],
-    "correct_top1": false,
-    "correct_top2": true
-  },
-  {
-    "base_date": "2026-12-09",
-    "target_date": "2026-12-10",
-    "date": "2026-12-10",
-    "base_state": 3,
-    "base_state_name": "Stagnant",
-    "base_return_pct": 0.108,
-    "regime": "SP",
-    "net_flow": 2757.79,
-    "predicted_state": 1,
-    "predicted_state_name": "Upward",
-    "actual_state": 3,
-    "actual_state_name": "Stagnant",
-    "actual_return_pct": 0.158,
-    "probs": [0.3809, 0.2667, 0.3524],
     "correct_top1": false,
     "correct_top2": true
   }
