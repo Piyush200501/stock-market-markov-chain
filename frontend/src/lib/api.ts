@@ -209,24 +209,24 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-07",
-  base_date_formatted: "Monday, 07 Dec 2026",
-  target_date: "2026-12-08",
-  target_date_formatted: "Tuesday, 08 Dec 2026",
-  today_date: "2026-12-07",
+  base_date: "2026-12-11",
+  base_date_formatted: "Friday, 11 Dec 2026",
+  target_date: "2026-12-14",
+  target_date_formatted: "Monday, 14 Dec 2026",
+  today_date: "2026-12-11",
   today_state: 1,
   today_state_name: "Upward",
-  today_regime: "SP",
-  today_return: 0.008613,
-  today_flow: 4028.24, // Real NSE FII+DII flow 2026-12-11
-  tomorrow_probs: [0.4202, 0.2059, 0.3739],
+  today_regime: "N",
+  today_return: 0.007837,
+  today_flow: 827.87, // Real NSE FII+DII flow 2026-12-12
+  tomorrow_probs: [0.405, 0.2523, 0.3427],
   predicted_state: 1,
   predicted_state_name: "Upward",
   top2_states: [1, 3],
   top2_state_names: ["Upward", "Stagnant"],
-  confidence: 0.4202,
-  confidence_pct: "42.0%",
-  transition_formula: "P(X_{t+1} | X_t=Upward, R_t=SP)",
+  confidence: 0.405,
+  confidence_pct: "40.5%",
+  transition_formula: "P(X_{t+1} | X_t=Upward, R_t=N)",
 };
 
 const DEFAULT_BASELINE_TPM: TPM = [
