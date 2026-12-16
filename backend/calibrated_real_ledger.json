@@ -1,27 +1,5 @@
 [
   {
-    "base_date": "2026-10-05",
-    "target_date": "2026-10-06",
-    "date": "2026-10-06",
-    "base_state": 1,
-    "base_state_name": "Upward",
-    "base_return_pct": 0.595,
-    "regime": "N",
-    "net_flow": 482.48,
-    "predicted_state": 1,
-    "predicted_state_name": "Upward",
-    "actual_state": 1,
-    "actual_state_name": "Upward",
-    "actual_return_pct": 0.972,
-    "probs": [
-      0.405,
-      0.2523,
-      0.3427
-    ],
-    "correct_top1": true,
-    "correct_top2": true
-  },
-  {
     "base_date": "2026-10-06",
     "target_date": "2026-10-07",
     "date": "2026-10-07",
@@ -941,28 +919,6 @@
       0.4202,
       0.2059,
       0.3739
-    ],
-    "correct_top1": false,
-    "correct_top2": true
-  },
-  {
-    "base_date": "2026-12-14",
-    "target_date": "2026-12-15",
-    "date": "2026-12-15",
-    "base_state": 3,
-    "base_state_name": "Stagnant",
-    "base_return_pct": 0.037,
-    "regime": "SP",
-    "net_flow": 2554.32,
-    "predicted_state": 1,
-    "predicted_state_name": "Upward",
-    "actual_state": 3,
-    "actual_state_name": "Stagnant",
-    "actual_return_pct": -0.119,
-    "probs": [
-      0.3809,
-      0.2667,
-      0.3524
     ],
     "correct_top1": false,
     "correct_top2": true
