@@ -209,16 +209,16 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-17",
-  base_date_formatted: "Thursday, 17 Dec 2026",
-  target_date: "2026-12-18",
-  target_date_formatted: "Friday, 18 Dec 2026",
-  today_date: "2026-12-17",
+  base_date: "2026-12-18",
+  base_date_formatted: "Friday, 18 Dec 2026",
+  target_date: "2026-12-21",
+  target_date_formatted: "Monday, 21 Dec 2026",
+  today_date: "2026-12-18",
   today_state: 3,
   today_state_name: "Stagnant",
   today_regime: "SP",
-  today_return: -0.000251,
-  today_flow: 2823.15, // Real NSE FII+DII flow 2026-12-17
+  today_return: 0.002658,
+  today_flow: 3975.38, // Real NSE FII+DII flow 2026-12-18
   tomorrow_probs: [0.3809, 0.2667, 0.3524],
   predicted_state: 1,
   predicted_state_name: "Upward",
