@@ -209,24 +209,24 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-21",
-  base_date_formatted: "Monday, 21 Dec 2026",
-  target_date: "2026-12-22",
-  target_date_formatted: "Tuesday, 22 Dec 2026",
-  today_date: "2026-12-21",
-  today_state: 2,
-  today_state_name: "Downward",
-  today_regime: "SN",
-  today_return: -0.006473,
-  today_flow: -1775.03, // Real NSE FII+DII flow 2026-12-23
-  tomorrow_probs: [0.3756, 0.4131, 0.2113],
-  predicted_state: 2,
-  predicted_state_name: "Downward",
-  top2_states: [2, 1],
-  top2_state_names: ["Downward", "Upward"],
-  confidence: 0.4131,
-  confidence_pct: "41.3%",
-  transition_formula: "P(X_{t+1} | X_t=Downward, R_t=SN)",
+  base_date: "2026-12-23",
+  base_date_formatted: "Wednesday, 23 Dec 2026",
+  target_date: "2026-12-24",
+  target_date_formatted: "Thursday, 24 Dec 2026",
+  today_date: "2026-12-23",
+  today_state: 3,
+  today_state_name: "Stagnant",
+  today_regime: "N",
+  today_return: 0.002385,
+  today_flow: 174.83, // Real NSE FII+DII flow 2026-12-24
+  tomorrow_probs: [0.3769, 0.3321, 0.291],
+  predicted_state: 1,
+  predicted_state_name: "Upward",
+  top2_states: [1, 2],
+  top2_state_names: ["Upward", "Downward"],
+  confidence: 0.3769,
+  confidence_pct: "37.7%",
+  transition_formula: "P(X_{t+1} | X_t=Stagnant, R_t=N)",
 };
 
 const DEFAULT_BASELINE_TPM: TPM = [
@@ -484,42 +484,6 @@ function generateFallbackFlowSeries(days = 60): FlowPoint[] {
 }
 
 const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
-  {
-    "base_date": "2026-10-14",
-    "target_date": "2026-10-15",
-    "date": "2026-10-15",
-    "base_state": 2,
-    "base_state_name": "Downward",
-    "base_return_pct": -0.438,
-    "regime": "N",
-    "net_flow": 813.0,
-    "predicted_state": 1,
-    "predicted_state_name": "Upward",
-    "actual_state": 1,
-    "actual_state_name": "Upward",
-    "actual_return_pct": 1.643,
-    "probs": [0.3871, 0.3502, 0.2627],
-    "correct_top1": true,
-    "correct_top2": true
-  },
-  {
-    "base_date": "2026-10-15",
-    "target_date": "2026-10-16",
-    "date": "2026-10-16",
-    "base_state": 1,
-    "base_state_name": "Upward",
-    "base_return_pct": 1.643,
-    "regime": "SN",
-    "net_flow": -1965.98,
-    "predicted_state": 1,
-    "predicted_state_name": "Upward",
-    "actual_state": 1,
-    "actual_state_name": "Upward",
-    "actual_return_pct": 0.645,
-    "probs": [0.4231, 0.3333, 0.2436],
-    "correct_top1": true,
-    "correct_top2": true
-  },
   {
     "base_date": "2026-10-16",
     "target_date": "2026-10-19",
@@ -1291,6 +1255,42 @@ const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
     "actual_state_name": "Downward",
     "actual_return_pct": -0.647,
     "probs": [0.3809, 0.2667, 0.3524],
+    "correct_top1": false,
+    "correct_top2": false
+  },
+  {
+    "base_date": "2026-12-21",
+    "target_date": "2026-12-22",
+    "date": "2026-12-22",
+    "base_state": 2,
+    "base_state_name": "Downward",
+    "base_return_pct": -0.647,
+    "regime": "SN",
+    "net_flow": -1775.03,
+    "predicted_state": 2,
+    "predicted_state_name": "Downward",
+    "actual_state": 2,
+    "actual_state_name": "Downward",
+    "actual_return_pct": -0.382,
+    "probs": [0.3756, 0.4131, 0.2113],
+    "correct_top1": true,
+    "correct_top2": true
+  },
+  {
+    "base_date": "2026-12-22",
+    "target_date": "2026-12-23",
+    "date": "2026-12-23",
+    "base_state": 2,
+    "base_state_name": "Downward",
+    "base_return_pct": -0.382,
+    "regime": "N",
+    "net_flow": 797.13,
+    "predicted_state": 1,
+    "predicted_state_name": "Upward",
+    "actual_state": 3,
+    "actual_state_name": "Stagnant",
+    "actual_return_pct": 0.238,
+    "probs": [0.3871, 0.3502, 0.2627],
     "correct_top1": false,
     "correct_top2": false
   }
