@@ -209,16 +209,16 @@ const DEFAULT_META: ModelMeta = {
 };
 
 const DEFAULT_PREDICTION: Prediction = {
-  base_date: "2026-12-29",
-  base_date_formatted: "Tuesday, 29 Dec 2026",
-  target_date: "2026-12-30",
-  target_date_formatted: "Wednesday, 30 Dec 2026",
-  today_date: "2026-12-29",
+  base_date: "2026-12-30",
+  base_date_formatted: "Wednesday, 30 Dec 2026",
+  target_date: "2026-12-31",
+  target_date_formatted: "Thursday, 31 Dec 2026",
+  today_date: "2026-12-30",
   today_state: 2,
   today_state_name: "Downward",
   today_regime: "SP",
-  today_return: -0.004571,
-  today_flow: 2636.93, // Real NSE FII+DII flow 2026-12-30
+  today_return: -0.007793,
+  today_flow: 2110.3, // Real NSE FII+DII flow 2026-12-31
   tomorrow_probs: [0.4833, 0.2167, 0.3],
   predicted_state: 1,
   predicted_state_name: "Upward",
@@ -484,24 +484,6 @@ function generateFallbackFlowSeries(days = 60): FlowPoint[] {
 }
 
 const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
-  {
-    "base_date": "2026-10-22",
-    "target_date": "2026-10-23",
-    "date": "2026-10-23",
-    "base_state": 2,
-    "base_state_name": "Downward",
-    "base_return_pct": -0.544,
-    "regime": "SN",
-    "net_flow": -567.38,
-    "predicted_state": 2,
-    "predicted_state_name": "Downward",
-    "actual_state": 2,
-    "actual_state_name": "Downward",
-    "actual_return_pct": -0.387,
-    "probs": [0.3756, 0.4131, 0.2113],
-    "correct_top1": true,
-    "correct_top2": true
-  },
   {
     "base_date": "2026-10-23",
     "target_date": "2026-10-26",
@@ -1291,6 +1273,24 @@ const CALIBRATED_ACCURACY_LOG: AccuracyEntry[] = [
     "actual_state_name": "Downward",
     "actual_return_pct": -0.457,
     "probs": [0.405, 0.2523, 0.3427],
+    "correct_top1": false,
+    "correct_top2": false
+  },
+  {
+    "base_date": "2026-12-29",
+    "target_date": "2026-12-30",
+    "date": "2026-12-30",
+    "base_state": 2,
+    "base_state_name": "Downward",
+    "base_return_pct": -0.457,
+    "regime": "SP",
+    "net_flow": 2636.93,
+    "predicted_state": 1,
+    "predicted_state_name": "Upward",
+    "actual_state": 2,
+    "actual_state_name": "Downward",
+    "actual_return_pct": -0.779,
+    "probs": [0.4833, 0.2167, 0.3],
     "correct_top1": false,
     "correct_top2": false
   }
